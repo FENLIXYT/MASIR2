@@ -1,0 +1,24 @@
+{
+  "project_info": {
+    "project_number": "669511585620",
+    "project_id": "masir-c8b3c",
+    "storage_bucket": "masir-c8b3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669511585620:android:635aa20173b4196dd4c2c1",
+        "android_client_info": { "package_name": "app.masir" }
+      },
+      "oauth_client": [
+        {
+          "client_id": "669511585620-sf1cm5q2uqdmgvs93lkl54qtibtqm1b8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [ { "current_key": "AIzaSyBERKx1kwHqmeN23mexBRnz0hxvhBaU2o" } ],
+      "services": { "appinvite_service": { "other_platform_oauth_client": [] } }
+    }
+  ],
+  "configuration_version": "1"
+}
