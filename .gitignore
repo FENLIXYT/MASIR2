@@ -1,0 +1,9 @@
+# Android/Gradle build outputs
+.gradle/
+**/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+.DS_Store
