@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_notif_card"
+    android:gravity="center_vertical"
+    android:layoutDirection="rtl"
+    android:orientation="horizontal"
+    android:paddingBottom="5dp"
+    android:paddingEnd="12dp"
+    android:paddingStart="12dp"
+    android:paddingTop="5dp">
+
+    <ImageView
+        android:id="@+id/nt_dino"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:background="@drawable/bg_notif_dino"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/dino_line" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/nt_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textColor="#17120A"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/nt_phase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textColor="#3A2C10"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <Chronometer
+        android:id="@+id/nt_chrono"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:layoutDirection="ltr"
+        android:textColor="#17120A"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/nt_paused"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:layoutDirection="ltr"
+        android:textColor="#17120A"
+        android:textSize="24sp"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/nt_toggle_small"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="10dp"
+        android:background="@drawable/bg_notif_btn_main"
+        android:padding="10dp"
+        android:src="@drawable/ic_nt_pause" />
+</LinearLayout>

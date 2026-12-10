@@ -1,0 +1,9 @@
+<resources>
+    <style name="MasirTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/masir_bg</item>
+        <item name="android:statusBarColor">@color/masir_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/masir_bg</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
